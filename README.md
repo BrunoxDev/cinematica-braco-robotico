@@ -6,7 +6,7 @@
 > Projeto de portfólio de **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)), criado em **25/12/2026**.
 > Skill: **Engenharia Mecatrônica (estudos) / Python** · Nível: **Intermediário/Avançado**
 
-> 📚 Estudo preparatório: Bruno inicia **Engenharia Mecatrônica na UNICID em fevereiro de 2027**. Este projeto faz parte da preparação para o curso.
+> 📚 Estudo de Engenharia Mecatrônica, área que estou cursando e na qual sigo me aprofundando.
 
 ## O que é
 Calcula a **cinemática direta** (ângulos das juntas → posição da garra) e a **inversa** (posição desejada → ângulos) de um braço robótico de 2 juntas, com verificação numérica de ida e volta.
